@@ -1,0 +1,1 @@
+# Azure-VM-Scale-Set-with-Terraform
